@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Parts</h1>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="customers.html">Customers</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="invoices.html">Invoices</a>
+    </nav>
+</header>
+<main>
+    <h2>Add Part</h2>
+    <form id="partForm">
+        <input type="text" id="partName" placeholder="Part Name" required>
+        <input type="number" id="partPrice" placeholder="Price" required>
+        <button type="submit">Add Part</button>
+    </form>
+    <h2>Parts List</h2>
+    <table id="partTable">
+        <thead>
+            <tr><th>Name</th><th>Price</th></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

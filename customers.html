@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Customers</h1>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="parts.html">Parts</a>
+        <a href="invoices.html">Invoices</a>
+    </nav>
+</header>
+<main>
+    <h2>Add Customer</h2>
+    <form id="customerForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="phone" placeholder="Phone" required>
+        <button type="submit">Add Customer</button>
+    </form>
+    <h2>Customer List</h2>
+    <table id="customerTable">
+        <thead>
+            <tr><th>Name</th><th>Phone</th></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
